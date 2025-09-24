@@ -1,0 +1,111 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    background-color: #222;
+}
+.card{
+    width: 90%;
+    max-width: 470px;
+    background: linear-gradient(135deg, #00feba,#5b548a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 100px auto 0;
+    border-radius: 20px;
+    padding: 40px 35px;
+    text-align: center;
+}
+.card .search{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.card .search input{
+    padding: 15px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+    width: 85%;
+    height: 50px;
+    font-size: 18px;
+    background-color: #ebfffc;
+}
+.card .search button{
+    padding: 10px;
+    border-radius: 50px;
+    background-color: #ebfffc;
+    border: none;
+    height: 50px;
+    width: 50px;
+    font-size: 20px;
+    cursor: pointer;
+    outline: none;
+}
+.card .search button i{
+    color: #a09f9f;
+    font-size: 20px;
+}
+.sun{
+    margin:20px auto;
+
+}
+.content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    margin-bottom: 20px;
+}
+.content h1{
+    font-size: 80px;
+    color: #ebfffc;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+.content h2{
+    font-size: 40px;
+    color: #ebfffc;
+    font-weight: 500;
+}
+.foot{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 20px;
+}
+.humidity , .wind{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.humidity img , .wind img{
+    width: 50px;
+    margin-right: 10px;
+}
+.humidity .text , .wind .text{
+    display: flex;
+    flex-direction: column;
+    margin-left: 15px;
+    height: 100%;
+}
+.humidity .text h2 , .wind .text h2{
+    font-size: 30px;
+    color: #ebfffc;
+    font-weight: 500
+}
+.humidity .text h3 , .wind .text h3{
+    font-size: 20px;
+    color: #ebfffc;
+    font-weight: 500
+}
+
+
+
