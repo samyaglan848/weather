@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>weather</title>
+    <link rel="stylesheet" href="weather.css">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css">
+</head>
+<body>
+    <div class="card">
+        <div class="search">
+            <input type="text" class="search-bar" placeholder="Search">
+            <button onclick="getWeather()"><i class="fas fa-search "></i></button>
+        </div>
+        <div class="sun">
+            <img src="images/clear.png" alt="">
+        </div>
+        <div class="content">
+            <h1>7°C</h1>
+            <h2 >NEW YORK</h2>
+        </div>
+        <div class="foot">
+            <div class="humidity">
+                <img src="images/humidity.png" alt="">
+                <div class="text">
+                    <h2>50%</h2>
+                    <h3>Humidity</h3>
+                </div>
+            </div>
+            <div class="wind">
+                <img src="images/wind.png" alt="">
+                <div class="text">
+                    <h2>15 km/h</h2>
+                    <h3>Wind Speed</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="weather.js"></script>
+</body>
+</html>
